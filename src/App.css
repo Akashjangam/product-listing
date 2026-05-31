@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+.container h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
